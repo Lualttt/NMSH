@@ -1,3 +1,2 @@
-global using CamBob = MonoBehaviourPublicTrplVeofdeVevaCaRiVeUnique;
-global using Recoil = MonoBehaviourPublicVeVeUnique;
-global using Shake = MonoBehaviourPublicShdaguShpuheObShInShUnique;
+global using CameraShaker = MonoBehaviourPublicShdaguShpuheObShInShUnique;
+global using Gun = MonoBehaviour2PublicTrguGamubuGaSiBoSiUnique;

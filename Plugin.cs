@@ -2,6 +2,7 @@ using BepInEx;
 using BepInEx.IL2CPP;
 using UnityEngine;
 using HarmonyLib;
+using MilkShake;
 
 namespace NMSH
 {
@@ -15,19 +16,14 @@ namespace NMSH
             Log.LogInfo($"Plugin {PluginInfo.PLUGIN_GUID} is loaded!");
         }
 
-        [HarmonyPatch(typeof(Shake), nameof(Shake.Awake))]
-        [HarmonyPostfix]
-        public static void RemoveMoreShake()
-        {
-            GameObject.Destroy(GameObject.Find("Camera/Recoil/Shake").GetComponent<MilkShake.Shaker>());
-        }
-
-        [HarmonyPatch(typeof(CamBob), nameof(CamBob.BobOnce))]
-        [HarmonyPatch(typeof(Recoil), nameof(Recoil.AddRecoil))]
+        [HarmonyPatch(typeof(CameraShaker), nameof(CameraShaker.ShakeWithPresetAndRatio))]
         [HarmonyPrefix]
-        public static bool NoMoreShaking()
+        public static bool NoMoreShaking(ShakePreset param_1, float param_2)
         {
-            return false;
+          if (param_1 != CameraShaker.Instance.gunPreset)
+              return false;
+
+          return true;
         }
     }
 

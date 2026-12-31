@@ -4,10 +4,10 @@
     <TargetFramework>netstandard2.1</TargetFramework>
     <AssemblyName>NMSH</AssemblyName>
     <Description>No More Screen Shake</Description>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <LangVersion>latest</LangVersion>
-    <BepInExDirectory>/media/lualt/2TB/SteamLibrary/steamapps/common/Crab Game/BepInEx</BepInExDirectory>
+    <BepInExDirectory>/mnt/91d3e1f1-5ea3-4cfc-88c0-812729096b24/Steam/Native/SteamLibrary/steamapps/common/Crab Game/BepInEx</BepInExDirectory>
   </PropertyGroup>
 
   <ItemGroup>
